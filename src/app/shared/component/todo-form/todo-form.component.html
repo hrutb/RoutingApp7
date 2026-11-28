@@ -1,0 +1,28 @@
+
+
+
+<mat-dialog-content>
+<form action=" " [formGroup]="todoForm">
+     <div class="form-group" >
+          <label for="">Todo title</label>
+          <input type="text" class="form-control" formControlName="title">
+          <strong *ngIf=""></strong>
+    </div>
+         <div class="form-group">
+          <label for="">Todo completed</label>
+          <select type="text" class="form-control" formControlName="completed">
+               <option [ngValue]="false">No</option>
+               <option [ngValue]="true">Yes</option>
+          </select>
+    </div>
+
+
+</form>
+
+</mat-dialog-content>
+
+<mat-dialog-actions>
+      <button mat-raised-button color="primary" class="w-100" *ngIf="!IsInEditMode" (click)="onSubmitTodo()">Add Post</button>
+      <button mat-raised-button color="primary" class="w-100" type="button"  *ngIf="IsInEditMode" (click)="onUpdateTodo()">Update Post</button>
+
+</mat-dialog-actions>

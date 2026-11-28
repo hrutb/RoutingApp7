@@ -1,0 +1,12 @@
+<!-- <p>todo-card works!</p> -->
+<div class="card mt-5">
+    <div class="card-header">
+          {{todoObj.title}}
+    </div>
+   <div class="card-body">
+         <strong>Completed:</strong> {{todoObj.completed? "Yes":'No'}}
+   </div>
+    <div class="card-footer d-flex justify-content-between">
+          <button mat-raised-button color="primary" (click)="onEdit()">Edit</button>
+          <button mat-raised-button color="warn" (click)="onRemove()">Remove</button>
+    </div>
